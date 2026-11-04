@@ -1,0 +1,258 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="H4VGxmYmq5GhNFF_2gJ7">
+    <mxGraphModel dx="3703" dy="1795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=15;fontStyle=1" value="AI cameras and sensors&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="140" x="-1860" y="-1070" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=15;fontStyle=1" value="SafeSite System&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="140" x="-1490" y="-1070" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Field supervisor and site manager" vertex="1">
+          <mxGeometry height="30" width="160" x="-730" y="-1080" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="30" width="40" x="-1810" y="-1020" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="streams real time video across all construction site&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="210" x="-1895" y="-920" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-1790.5" y="-980" as="sourcePoint" />
+            <mxPoint x="-1790.5" y="-930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-1680" y="-890.5" as="sourcePoint" />
+            <mxPoint x="-1590" y="-890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="detect safety violation (such as : no helmet or under crane load)" vertex="1">
+          <mxGeometry height="50" width="160" x="-1570" y="-915" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-1400" y="-890.5" as="sourcePoint" />
+            <mxPoint x="-1340" y="-890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="identify worker and location" vertex="1">
+          <mxGeometry height="60" width="160" x="-1335" y="-920" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-1170" y="-890" as="sourcePoint" />
+            <mxPoint x="-1100" y="-890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Generate Alert&amp;nbsp;&lt;div&gt;(violation details &amp;amp; snapshots)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="180" x="-1090" y="-920" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Receive instant alerts&lt;div&gt;(alerts are received on the phone)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="-750" y="-940" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-580" y="-915" as="sourcePoint" />
+            <mxPoint x="-490" y="-914.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Proceedes to the violation site" vertex="1">
+          <mxGeometry height="60" width="160" x="-470" y="-940" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=1;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0149" as="geometry">
+            <mxPoint x="-1000" y="-1020" as="sourcePoint" />
+            <mxPoint x="-388" y="-960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-24" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-1000.5" y="-940" as="sourcePoint" />
+            <mxPoint x="-1000.5" y="-1020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-25" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-380" y="-870" as="sourcePoint" />
+            <mxPoint x="-380" y="-820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-26" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Did an incident or an injury occur ?" vertex="1">
+          <mxGeometry height="110" width="130" x="-440" y="-810" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-28" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.24" as="geometry">
+            <mxPoint x="-460" y="-760" as="sourcePoint" />
+            <mxPoint x="-680" y="-730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;yes&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-520" y="-800" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Start Incident Reporting Process&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="-800" y="-710" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-33" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-620" y="-680.5" as="sourcePoint" />
+            <mxPoint x="-580" y="-680.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Record cause and corrective actions&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-570" y="-710" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-510.5" y="-640" as="sourcePoint" />
+            <mxPoint x="-510.5" y="-580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-36" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;Is there serious injury or fatality&lt;/font&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="120" width="130" x="-575" y="-570" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-37" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;" target="hb_ZnMWfUSYH-cKHwTQJ-38" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2667" as="geometry">
+            <mxPoint x="-580" y="-510" as="sourcePoint" />
+            <mxPoint x="-700" y="-480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Send report to ministry of labor&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-760" y="-460" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-39" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3444" as="geometry">
+            <mxPoint x="-440" y="-510" as="sourcePoint" />
+            <mxPoint x="-310" y="-460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Yes&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-660" y="-550" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;No&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-440" y="-550" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Close Incident file&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-370" y="-450" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-44" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0087" as="geometry">
+            <Array as="points">
+              <mxPoint x="-110" y="-755" />
+              <mxPoint x="-110" y="-715" />
+            </Array>
+            <mxPoint x="-300" y="-755" as="sourcePoint" />
+            <mxPoint x="-110" y="-715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;No&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-290" y="-800" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Record violation into worker&#39;s file&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-200" y="-700" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-47" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-70" y="-670.5" as="sourcePoint" />
+            <mxPoint x="-10" y="-670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Check for repeated violation&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" y="-700" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-50" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="59.5" y="-630" as="sourcePoint" />
+            <mxPoint x="59.5" y="-570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-51" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Is there repeated violation?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="130" y="-560" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-52" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2667" as="geometry">
+            <mxPoint x="50" y="-440" as="sourcePoint" />
+            <mxPoint x="-70" y="-390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Yes&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-50" y="-480" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;br&gt;Schedule Compulsory Safety Training&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="-170" y="-380" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-56" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3444" as="geometry">
+            <mxPoint x="90" y="-440" as="sourcePoint" />
+            <mxPoint x="220" y="-390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=16;" value="Record Violation notice&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="190" x="140" y="-360" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;No&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="-470" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-65" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.8431" as="geometry">
+            <mxPoint x="-280" y="-280" as="sourcePoint" />
+            <mxPoint x="-700" y="-370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-66" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-280" y="-280" as="sourcePoint" />
+            <mxPoint x="-280" y="-370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-67" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.8431" as="geometry">
+            <mxPoint x="290" y="-220" as="sourcePoint" />
+            <mxPoint x="-130" y="-310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-68" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2857" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="-220" />
+            </Array>
+            <mxPoint x="290" y="-220" as="sourcePoint" />
+            <mxPoint x="290" y="-290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-69" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-520" y="-120" />
+              <mxPoint x="-430" y="-120" />
+            </Array>
+            <mxPoint x="-520" y="-260" as="sourcePoint" />
+            <mxPoint x="-260" y="-120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-71" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.7297" as="geometry">
+            <mxPoint x="-260" y="-120" as="sourcePoint" />
+            <mxPoint x="10" y="-220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-72" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-240" y="-120" as="sourcePoint" />
+            <mxPoint x="-240" y="-70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-74" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="-260" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="hb_ZnMWfUSYH-cKHwTQJ-75" parent="1" style="text;whiteSpace=wrap;html=1;fontStyle=1;fontSize=14;" value="&lt;p&gt;END&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="80" x="-220" y="-60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
